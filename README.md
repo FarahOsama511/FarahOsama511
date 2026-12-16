@@ -5,7 +5,7 @@
 
 # Hi, I'm Farah Osama 👋
 
-**Flutter Developer at Zikola** · Computer & Control Systems Engineering student, Mansoura University (expected 2027)
+Computer & Control Systems Engineering student, Mansoura University (expected 2027)
 
 📫 [LinkedIn](https://www.linkedin.com/in/farah-osama/) · [farahosama619@gmail.com](mailto:farahosama619@gmail.com)
 
