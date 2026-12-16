@@ -1,43 +1,29 @@
-<p align="center">
-  <b>Hi there, I'm Farah Osama</b> 👋 <br>
-</p>
 
 
-# Hi, I'm Farah Osama 👋
 
-Computer & Control Systems Engineering student, Mansoura University (expected 2027)
+<h1 align="center">Hi there, I'm Farah 👋</h1>
 
-📫 [LinkedIn](https://www.linkedin.com/in/farah-osama/) · [farahosama619@gmail.com](mailto:farahosama619@gmail.com)
+<p align="center"><b>Flutter Developer</b> who enjoys turning ideas into smooth, useful mobile apps.</p>
 
-## 🚀 What I do
+## 🙋‍♀️ About Me
 
-- Worked on **20+ WebView apps**, plus e-commerce and in-house applications
-- Publish apps to **Google Play** and the **Apple App Store**
-- Work on **automated push notifications for Salla store apps**, from app installation to notification delivery
-- Build **permission-based** apps, **real-time** features with WebSocket, and **Moyasar** payments
+- 📱 I build cross-platform apps with Flutter and Dart
+- 🎓 Computer & Control Systems Engineering student at Mansoura University
+- 🧩 I care about clean code, clear structure and a good user experience
+- 🌱 Always learning and trying new things
+- 🤝 I enjoy working in teams and sharing what I know
 
-## 🛠️ Tech Stack
+## 🛠️ Tools I Work With
 
-| Area | Tools |
-|---|---|
-| Language & Framework | Dart, Flutter |
-| State Management | Cubit (flutter_bloc), Provider |
-| Architecture | Clean Architecture, MVVM, SOLID |
-| Backend Integration | REST APIs, Dio, WebSocket, Firebase (FCM) |
-| Storage | SQLite, SharedPreferences, Secure Storage |
-| Tools | Git, Postman, Apidog, Figma, Android Studio, VS Code |
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-## 📱 Selected Work
+## 📫 Let's Connect
 
-**Rayz: Arabic/English E-Commerce App**
-Moyasar payments, FCM notifications, coupons, loyalty points, order tracking, Dark/Light mode.
-
-**HR System: Permission Management App**
-Dynamic permission guard that controls screens, features and UI actions per user.
-
-**Opal: Student Transportation Management**
-Trip booking with separate workflows for students, supervisors and admins (Cubit, Clean Architecture).
-
-**Fitronics Store: WebView App**
-Published on Google Play and the App Store.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/farah-osama/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:farahosama619@gmail.com)
 
