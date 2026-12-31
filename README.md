@@ -24,13 +24,15 @@ Building scalable, production-ready cross-platform mobile applications with **Fl
 
 ## Technical Skills
 
-| Category | Technologies & Concepts |
+| Category | Skills & Technologies |
 | :--- | :--- |
 | **Languages & Framework** | Dart, Flutter |
-| **State Management & Architecture** | Cubit (`flutter_bloc`), Provider, Clean Architecture, MVVM, SOLID, OOP |
-| **Integration & Real-Time** | REST APIs, Dio, JSON Parsing, WebSocket, Firebase, FCM, WebView, Salla Apps, Moyasar, Apple Pay |
-| **Storage & Navigation** | SQLite (`sqflite`), SharedPreferences, `flutter_secure_storage`, `get_it`, `go_router` |
-| **Tools & UI** | Git, GitHub, Postman, Apidog, VS Code, Android Studio, Figma, DevTools, Localization (RTL/LTR), Responsive UI |
+| **Architecture & State Management** | Clean Architecture, Feature-Based Structure, Repository Pattern, MVVM, Offline-First Architecture, SOLID, OOP, Cubit (`flutter_bloc`), Provider, Dependency Injection (`get_it`) |
+| **Networking & Real-Time** | REST APIs, Dio (Interceptors, Auto Token Refresh, Request Cancellation), `http`, JSON Parsing, Cursor-Based Pagination, WebSocket, Pusher Channels |
+| **Backend, Payments & Notifications** | Firebase, FCM, Local Notifications (`flutter_local_notifications`), Supabase, Moyasar (Mada, Visa, Mastercard), Apple Pay, Salla Store Apps |
+| **Storage, Security & Navigation** | SQLite (`sqflite`), `flutter_secure_storage`, SharedPreferences, `cached_network_image`, `go_router`, Permission-Based Access Control |
+| **UI/UX & App Polish** | Responsive UI (`flutter_screenutil`), Arabic (RTL) & English Localization (`intl`), Persistent Dark/Light Mode, Shimmer/Skeleton Loading, WebView (`webview_flutter`), Connectivity Handling |
+| **Testing, Code Quality & Tools** | Unit Testing (`flutter_test`, `mockito`), `dartz`, `equatable`, `build_runner`, Git, GitHub, Postman, Apidog, Figma, VS Code, Android Studio, Flutter DevTools, Google Play & App Store Publishing |
 
 ---
 
