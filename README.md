@@ -6,7 +6,9 @@
 
 Building scalable, production-ready cross-platform mobile applications with **Flutter & Dart** — focused on Clean Architecture, real-time systems, and smooth user experiences.
 
-[Download CV](https://github.com/FarahOsama511/FarahOsama511/raw/master/Farah_Osama_CV.pdf) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/farah-osama/) &nbsp;·&nbsp; [Email](mailto:farahosama619@gmail.com)
+[![Download CV](https://img.shields.io/badge/Download%20CV-02569B?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/FarahOsama511/FarahOsama511/raw/master/Farah_Osama_CV.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/farah-osama/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:farahosama619@gmail.com)
 
 </div>
 
